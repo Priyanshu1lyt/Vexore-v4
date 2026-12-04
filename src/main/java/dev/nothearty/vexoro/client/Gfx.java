@@ -41,7 +41,7 @@ public final class Gfx {
         rect(x, y + t, t, h - 2 * t, argb); rect(x + w - t, y + t, t, h - 2 * t, argb);
     }
 
-    public int text(String s, int x, int y, int argb, boolean shadow) { return c.drawText(tr, s, x, y, argb, shadow); }
+    public void text(String s, int x, int y, int argb, boolean shadow) { c.drawText(tr, s, x, y, argb, shadow); }
     public int width(String s) { return tr.getWidth(s); }
     public int lineHeight() { return tr.fontHeight; }
 
